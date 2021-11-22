@@ -1,15 +1,17 @@
 ## ALU
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_input.png" width="200">
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_input.png" width="200">
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_input.png)
+La ALU lee los registros, la instruccion y la memoria de datos
+input:  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_inputs.png" width="600">  
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_out.png)
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_control.png)
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_addr.png)
+output:  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_out.png" width="600">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_control.png" width="600">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_addr.png" width="600">  
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_suma_resta.png)
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_copy_zero.png)
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_cmp.png)
+operadores:  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_suma_resta.png" width="600">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_copy_zero.png" width="600">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_cmp.png" width="600">  
 
 
 
