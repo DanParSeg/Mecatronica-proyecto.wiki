@@ -6,3 +6,30 @@ Este robot tiene una pagina web xon pautas para la [instalacion[(http://diwo.bq.
 
 En esta parte del blog veremos que partes de este cochecito vamos a utilizar.
 
+### Cuerpo del coche
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/cuerpo_coche.png)
+
+### Sensor infrarrojo
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared.png)
+
+
+
+### Guardabarros ruedas
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/guardabarros.png)
+
+### Portapilas
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/portapilas.png)
+
+### Ruedas
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/ruedas_print_bot.png)
+
+### Coche completo
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/coche_completo.png)
+
+
