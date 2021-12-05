@@ -10,11 +10,15 @@ En esta parte del blog veremos que partes de este cochecito vamos a utilizar.
 
 ![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/cuerpo_coche.png)
 
+### Base del coche 
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/base_robot.png)
+
 ### Sensor infrarrojo
 
 ![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared.png)
 
-
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_por_abajo.png)
 
 ### Guardabarros ruedas
 
