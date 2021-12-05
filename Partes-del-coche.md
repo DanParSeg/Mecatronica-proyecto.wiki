@@ -1,6 +1,7 @@
 # Materiales
 
 ## Servos Sm-s4303R motor
+[datasheet](https://www.tme.eu/Document/004105658202ef89808bba102ca4bf3f/POLOLU-1248.pdf)
 
 ![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/servo.png)
 
