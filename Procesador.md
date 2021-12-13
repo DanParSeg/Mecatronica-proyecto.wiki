@@ -20,43 +20,62 @@
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/puerto serie.png" width="1000">  
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_serie.png" width="1000">  
  
-## 
+## Modulo de sincronización:
+* recibe las entradas de los sensores y las sincroniza con el reloj antes de que pasen a los registros del procesador.
+* importante para evitar glitches, más info:https://github.com/myTeachingURJC/Mecatronica/wiki/S5:-Sensores-binarios#etapa-3-sincronizaci%C3%B3n
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/sincronizacion.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_procesador.png" width="1000">  
 
+## RAM:
+* 256 bytes data
+    > memoria de lectura y escritura
+    > guarda variables
+
+* 256 bytes program
+    > memoria de solo lectura
+    > guarda las instrucciones en codigo máquina
 
 ## Registros
 * 4 registros de proposito general (r0, r1, r2, r3)
+* 4 registros especiales (flags, pc, RPin, WPin)
 * r1, r2 suelen ser argumentos de las instrucciones
 * r1 puede ser un puntero a memoria en load, store, jump
 * r0 suele ser el resultado de la instruccion
 
-
-
+### flags:
+```
+0 menor
+1 menor igual
+2 igual
+3 mayor igual
+4 mayor
 ```
 
+### pc: contador de programa
+* al arrancar empieza en 0
+* suma 1 cada vez que termina un ciclo de reloj (flanco de bajada!)
+* si se ejecuta un jump, se puede cambiar su valor
 
-4 registros especiales (flags, pc, RPin, WPin)
-    flags:
-    0 menor
-    1 menor igual
-    2 igual
-    3 mayor igual
-    4 mayor
+### RPin
+* 8 entradas 1 bit
+* se accede con la instruccion io 0
 
-    pc: contador de programa
-    al arrancar empieza en 0
-    suma 1 cada vez que termina un ciclo de reloj (flanco de bajada!)
-    si se ejecuta un jump, se puede cambiar su valor
+### WPin
+* 8 entradas 1 bit
+* se accede con la instruccion io 1
 
-    RPin
-    8 entradas 1 bit
-    se accede con la instruccion io 0
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_registros.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/cmp.png" width="1000">  
 
-    WPin
-    8 entradas 1 bit
-    se accede con la instruccion io 1
+## ALU y control:
+* lee todos los registros, la instruccion actual y la memoria de datos
+* produce 3 bytes de salida (out, control, addr)
+* out es el resultado de la instruccion, por ejemplo, en la suma 1+2 será 3.
+* control son 4 parejas de bits que indican en que registro se va a escribir y controlan la memoria ram
+* addr es la direccion de memoria de la memoria de datos, para las instrucciones de ld y st
 
-
-ALU and control:
+### Instrucciones:
+```
 0  add    args:           reads: r1,r2     writes: r0
     r0=r1+r2 suma
 1  sub    args:           reads: r1,r2     writes: r0
@@ -91,14 +110,16 @@ ALU and control:
 14 frst   args:           reads:           writes: flags
     flags=0 resetea el registro de flags
 15 not used
+```
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_inputs.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_out.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_control.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_suma_resta.png" width="1000">  
 
-RAM:
-256 bytes data
-    memoria de lectura y escritura
-    guarda variables
-256 bytes program
-    memoria de solo lectura
-    guarda las instrucciones en codigo máquina
+
+
+```
+
 
 Posibles mejoras:
 instruction set:
@@ -135,14 +156,9 @@ Devuelve 3 bytes de resultado.
 ```
 
 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_control.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_inputs.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_out.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_suma_resta.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/cmp.png" width="1000">  
-
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_procesador.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_registros.png" width="1000">  
 
 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/sincronizacion.png" width="1000">  
+
+
+
+
