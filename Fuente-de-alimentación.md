@@ -7,7 +7,7 @@
 
 
 
-## Disipador 7805
+## Regulador de tensión disipativo 7805
 
 [Informacion](https://www.sparkfun.com/datasheets/Components/LM7805.pdf) del 7805 
 
