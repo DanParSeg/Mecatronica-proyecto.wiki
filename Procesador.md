@@ -35,9 +35,6 @@
     > memoria de solo lectura
     > guarda las instrucciones en codigo máquina
 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/memoria_datos.png" width="1000">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/memoria_instr.png" width="1000">  
-
 ## Registros
 * 4 registros de proposito general (r0, r1, r2, r3)
 * 4 registros especiales (flags, pc, RPin, WPin)
@@ -119,16 +116,44 @@
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_control.png" width="1000">  
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_suma_resta.png" width="1000">  
 
-## Ensamblador externo
-* genera codigo maquina en hexadecimal para pegarlo directamente en las memorias de datos y programa
 
-## Posibles mejoras:
-* mejorar las instrucciones:
-> poner argumentos a add para que pueda sumar 2 datos de cualquier registro, en vez de solo r1+r2
-> también podría mejorar el addi para que me deje sumar literales de 1 byte...
-* cargar datos en memoria desde puerto serie:
-> para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
-* añadir una memoria de stack para poder hacer subrutinas y recursión.
+
+```
+
+
+Posibles mejoras:
+instruction set:
+    mejorar el set de instrucciones, por ejemplo, poner argumentos a add para que pueda sumar 2 datos
+    de cualquier registro, en vez de solo r1+r2
+    también podría mejorar el addi para que me deje sumar literales de 1 byte...
+cargar datos en memoria desde puerto serie:
+    para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
+cache
+    para mejorar la velocidad del reloj, si tuviera una fpga con reloj de GHz
+stack
+    añadir una memoria de stack para poder hacer subrutinas y recursión.
+
+ensamblador externo:
+generates hex data that can be pasted directly into program and data memories
+genera codigo maquina en hexadecimal para pegarlo directamente en las memorias de datos y programa
+
+programs:
+9-7
+bubblesort
+fibonacci
+siguelineas
+
+
+
+## ALU
+
+Lee los registros, la instruccion y la memoria de datos    
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_inputs.png" width="600">  
+
+Devuelve 3 bytes de resultado. 
+* out es el resultado de cada operación, por ejemplo, en una resta devuelve la resta.
+* control 
+```
 
 
 
