@@ -6,6 +6,7 @@
 Este proyecto se ha centrado en utilizar la FPGA Alhambra II para implementar un procesador monociclo que controle un robot siguelineas.
 
 Hemos usado IceStudio para controlar la fpga, usando collection jedi 1.11 (https://github.com/FPGAwars/Collection-Jedi)
+
 Para los diseños 3D y esquemas hemos usado FreeCad y Inkscape
 
 ## Autores
