@@ -3,11 +3,11 @@
 
 ## Proyecto
 
-Este proyecto se ha centrado en utilizar la fpga para realizar un procesador monociclo y así poder controlar cuanto necesitemos.
+Este proyecto se ha centrado en utilizar la fpga Alhambra II, implementar un procesador monociclo para controlar un robot siguelineas.
 
 ## Autores
 
-Somos [Daniel Parra](https://github.com/DanParSeg) y [Mario Esteban](https://github.com/marioesteban11) y queremos presentaros el procesador Hormiga.
+Somos [Daniel Parra](https://github.com/DanParSeg) y [Mario Esteban](https://github.com/marioesteban11) y queremos presentaros el robot controlado por el procesador Hormiga.
 
 ## Contenido
 
