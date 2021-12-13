@@ -1,5 +1,15 @@
 # Coche Final
 
+## Inicio
+Primera aproximación con los motores
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/video_coche_sin_guantes.gif)
+
+Segunda aproximación, esta vez con unas ruedas improvisadas
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/video_coche_con_guantes.gif)
+
+## Aproximación final coche
 Este modelo de coche que hemos utilizado se llama Printbot evolution que ha sido desarrollado por la empresa BQ y que nos ha prestado [Obijuan](https://github.com/Obijuan).
 
 Este robot tiene una pagina web xon pautas para la [instalacion](http://diwo.bq.com/montaje-del-printbot-evolution/) y numerosos sensores, actuadores y piezas que nos han ayudado a construir nuestro robot.
