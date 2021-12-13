@@ -13,7 +13,7 @@ Somos [Daniel Parra](https://github.com/DanParSeg) y [Mario Esteban](https://git
 
 Este proyecto lo vamos a dividir en varias fases:
 
-- Procesador (parte principal del proyecto)
+- Procesador
 - Materiales utilizados
 - Coche final
 - Alimentación externa del coche
