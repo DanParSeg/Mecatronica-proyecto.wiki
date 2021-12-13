@@ -116,44 +116,40 @@
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_control.png" width="1000">  
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_suma_resta.png" width="1000">  
 
+## ensamblador externo:
+* genera codigo maquina en hexadecimal para pegarlo directamente en las memorias de datos y programa
 
-
+Por ejemplo:
 ```
-
-
-Posibles mejoras:
-instruction set:
-    mejorar el set de instrucciones, por ejemplo, poner argumentos a add para que pueda sumar 2 datos
-    de cualquier registro, en vez de solo r1+r2
-    también podría mejorar el addi para que me deje sumar literales de 1 byte...
-cargar datos en memoria desde puerto serie:
-    para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
-cache
-    para mejorar la velocidad del reloj, si tuviera una fpga con reloj de GHz
-stack
-    añadir una memoria de stack para poder hacer subrutinas y recursión.
-
-ensamblador externo:
-generates hex data that can be pasted directly into program and data memories
-genera codigo maquina en hexadecimal para pegarlo directamente en las memorias de datos y programa
-
-programs:
-9-7
-bubblesort
-fibonacci
-siguelineas
-
-
-
-## ALU
-
-Lee los registros, la instruccion y la memoria de datos    
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_inputs.png" width="600">  
-
-Devuelve 3 bytes de resultado. 
-* out es el resultado de cada operación, por ejemplo, en una resta devuelve la resta.
-* control 
+#7+2
+zero r0
+addi 7
+copy r0r1 
+zero r0
+addi 2
+copy r0r2
+add
 ```
+da como salida:  
+text: 30 27 81 30 22 82 00 
+
+### Sintaxis especial
+* "\#" al principio de una línea es un comentario
+* "define :nombre valor" para definir una constante
+> los nombres de constantes deben empezar por ":"
+* "data arg0 arg1 arg2..." para escribir en la memoria de datos
+* ":tag" para definir una etiqueta
+> el postprocesador sustituirá todas las etiquetas por el numero de instrucción siguiente (en hexadecimal)
+* ignora líneas vacías, espacios y tabuladores al principio y final de cada linea
+
+
+## Posibles mejoras:
+*  mejorar el set de instrucciones:
+> poner argumentos a add para que pueda sumar 2 datos de cualquier registro, en vez de solo r1+r2
+> también podría mejorar el addi para que me deje sumar literales de 1 byte...
+* cargar datos en memoria desde puerto serie:
+> para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
+* añadir una memoria de stack para poder hacer subrutinas y recursión.
 
 
 
