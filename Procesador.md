@@ -1,17 +1,38 @@
 
+
+
 ## Características generales:
+* procesador monociclo
+* reloj de 10Hz, 12 MHz o paso a paso
+* 15 Instrucciones de 8 bits: 4bit opcode 4bit args
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/procesador.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/reloj.png" width="1000">  
+
+## Modulo de PWM:
+* recibe 2 bits y lo pasa a 2 señales de PWM para controlar los servos
+* funciona igual que el que vimos en clase: https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Control-digital-de-motores#generador-de-se%C3%B1ales-pwm
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/controlador_servos.png" width="1000"> 
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_servo.png" width="1000">  
+
+## Puerto Serie:
+* recibe y manda datos por el puerto serie
+* lo he usado para depurar, ver todos los registros del procesador
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/puerto serie.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_serie.png" width="1000">  
+ 
+## 
+
+
+## Registros
+* 4 registros de proposito general (r0, r1, r2, r3)
+* r1, r2 suelen ser argumentos de las instrucciones
+* r1 puede ser un puntero a memoria en load, store, jump
+* r0 suele ser el resultado de la instruccion
+
+
 
 ```
-procesador monociclo
-reloj de 10Hz, 12 MHz o paso a paso
-Instrucciones de 8 bits: 4bit opcode 4bit args
-15 instrucciones   
 
-Registros
-4 registros de proposito general (r0, r1, r2, r3)
-r1, r2 suelen ser argumentos de las instrucciones
-r1 puede ser un puntero a memoria en load, store, jump
-r0 suele ser el resultado de la instruccion
 
 4 registros especiales (flags, pc, RPin, WPin)
     flags:
@@ -111,13 +132,17 @@ Lee los registros, la instruccion y la memoria de datos
 Devuelve 3 bytes de resultado. 
 * out es el resultado de cada operación, por ejemplo, en una resta devuelve la resta.
 * control 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_out.png" width="600">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_control.png" width="600">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_addr.png" width="600">  
-
-operadores:  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_suma_resta.png" width="600">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_copy_zero.png" width="600">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki/alu_cmp.png" width="600">  
-
 ```
+
+
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_control.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_inputs.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_out.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/alu_suma_resta.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/cmp.png" width="1000">  
+
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_procesador.png" width="1000">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/dentro_registros.png" width="1000">  
+
+
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/sincronizacion.png" width="1000">  
