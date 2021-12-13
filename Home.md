@@ -3,7 +3,7 @@
 
 ## Proyecto
 
-Este proyecto se ha centrado en utilizar la fpga Alhambra II, implementar un procesador monociclo para controlar un robot siguelineas.
+Este proyecto se ha centrado en utilizar la FPGA Alhambra II, implementar un procesador monociclo para controlar un robot siguelineas.
 
 ## Autores
 
