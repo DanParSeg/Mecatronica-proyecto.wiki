@@ -146,6 +146,7 @@ text: 30 27 81 30 22 82 00
 ## Posibles mejoras:
 *  mejorar el set de instrucciones:
 > poner argumentos a add para que pueda sumar 2 datos de cualquier registro, en vez de solo r1+r2
+
 > también podría mejorar el addi para que me deje sumar literales de 1 byte...
 * cargar datos en memoria desde puerto serie:
 > para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
