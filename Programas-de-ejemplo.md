@@ -68,7 +68,7 @@ data:
 
 TODO: video
 
-## Fibonacci:
+## Fibonacci
 ```
 #valor 1 en r3
 
