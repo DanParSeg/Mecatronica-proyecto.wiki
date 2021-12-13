@@ -8,32 +8,31 @@ En esta parte del blog veremos que partes de este cochecito vamos a utilizar.
 
 ### Cuerpo del coche
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/cuerpo_coche.png)
+
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/cuerpo_coche.png" width="400">  
 
 ### Base del coche 
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/base_robot.png)
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/base_robot.png" width="600"> 
 
 ### Sensor infrarrojo
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_abajo_coche.png)
-
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_arriba_coche_completo.png)
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_abajo_coche.png" width="600"> 
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_arriba_coche_completo.png" width="600"> 
 
 ### Guardabarros ruedas
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/guardabarros.png)
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/guardabarros.png" width="600"> 
 
 ### Portapilas
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/portapilas.png)
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/portapilas.png" width="600"> 
 
 ### Ruedas
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/ruedas_print_bot.png)
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/ruedas_print_bot.png" width="600"> 
 
 ### Coche completo
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/coche_completo.png)
-
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/coche_completo.png" width="1000"> 
 
