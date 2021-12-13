@@ -10,16 +10,16 @@ Dos pisos de modelado
 
 Un piso con los sensores, motores y fpga encima de la base
 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/foto_un_piso_arriba.png" width="600">  
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/foto_un_piso_debajo.png" width="600"> 
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/foto_un_piso_arriba.png" width="500">  
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/foto_un_piso_debajo.png" width="500"> 
 
 
 ### Tercer intento de modelado
 
 Modelo mucho más compacto
 
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/compacto_abajo.png" width="600">
-<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/compacto_arriba.png" width="600">   
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/compacto_abajo.png" width="500">
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/compacto_arriba.png" width="500">   
 
 ### Modelado final
 
