@@ -1,5 +1,5 @@
-(Foto coche)
 
+<img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/coche_real_realidad.jpeg" width="1000">  
 
 ## Proyecto
 
