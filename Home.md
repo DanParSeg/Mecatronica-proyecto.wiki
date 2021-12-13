@@ -1,6 +1,8 @@
 
 <img src="https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/fotos_wiki_final/coche_real_realidad.jpeg" width="1000">  
 
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/siguelineas.gif)
+
 ## Proyecto
 
 Este proyecto se ha centrado en utilizar la FPGA Alhambra II para implementar un procesador monociclo que controle un robot siguelineas.
