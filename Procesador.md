@@ -151,6 +151,15 @@ text: 30 27 81 30 22 82 00
 > para cambiar el programa dinámicamente en vez de recompilar todo el procesador cada vez
 * añadir una memoria de stack para poder hacer subrutinas y recursión.
 
+## Pagina web con LEDs virtuales
+* basada en https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones#componentes-virtuales-en-la-fpga
+* se conecta con el procesador y puede mandar y recibir bits, que uso para encender leds virtuales.
+* https://danparseg.github.io/github_pages_test/
+
+## Instrucciones para arrancar el procesador:
+* cargar el programa que queramos con icestudio
+* arrancar el reloj con el pulsador 1: 3 toques para 12MHz
+
 
 
 
