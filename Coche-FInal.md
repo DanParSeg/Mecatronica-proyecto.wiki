@@ -16,9 +16,9 @@ En esta parte del blog veremos que partes de este cochecito vamos a utilizar.
 
 ### Sensor infrarrojo
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared.png)
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_abajo_coche.png)
 
-![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_por_abajo.png)
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/infrared_arriba_coche_completo.png)
 
 ### Guardabarros ruedas
 
