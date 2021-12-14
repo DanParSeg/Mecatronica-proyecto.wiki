@@ -66,7 +66,7 @@ data:
 11
 ```
 
-TODO: video
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/suma_simple.gif)
 
 ## Fibonacci
 ```
@@ -113,7 +113,7 @@ text:
 data:
 ```
 
-TODO: video
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/fibo.gif)
 
 ## Siguelíneas
 
@@ -300,3 +300,5 @@ text:
 data:
 0 2f 38 41 4a
 ```
+
+![](https://github.com/DanParSeg/Mecatronica-proyecto/blob/main/wiki_fotos/hormiga_icestudio/siguelineas.gif)
